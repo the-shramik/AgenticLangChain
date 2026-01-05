@@ -1,0 +1,14 @@
+[project]
+name = "agenticlangchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.10.0",
+    "langchain>=1.2.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.6",
+    "langchain-openai>=1.1.6",
+    "langchainhub>=0.1.21",
+]
